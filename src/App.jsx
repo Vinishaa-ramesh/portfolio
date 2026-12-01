@@ -118,7 +118,7 @@ export default function App() {
           <AboutSection />
           <ExperienceSection />
           <PublicationsSection />
-          {/* <ProjectsSection /> */}
+          <ProjectsSection />
           <SkillsSection />
           {/* <CertificationsSection /> */}
           <ContactSection />
