@@ -42,7 +42,7 @@ export default function ExperienceSection() {
                 <div className="role-contributions">
                   <h4>Impact</h4>
                   <ul className="bullet-list">
-                    {role.bullets.slice(0, 4).map((bullet) => (
+                    {role.bullets.slice(0, 6).map((bullet) => (
                       <li key={bullet}>{bullet}</li>
                     ))}
                   </ul>
