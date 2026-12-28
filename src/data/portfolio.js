@@ -13,7 +13,7 @@ export const portfolio = {
     { label: 'About', href: '#about' },
     { label: 'Experience', href: '#experience' },
     { label: 'Publications', href: '#publications' },
-    // { label: 'Projects', href: '#projects' },
+    { label: 'Projects', href: '#projects' },
     { label: 'Skills', href: '#skills' },
     // { label: 'Certifications', href: '#certifications' },
     { label: 'Contact', href: '#contact' },
