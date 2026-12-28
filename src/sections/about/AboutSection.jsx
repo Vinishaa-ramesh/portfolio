@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion';
 import SectionHeader from '../../common-components/SectionHeader';
+import TagList from '../../common-components/TagList';
 import { portfolio } from '../../data/portfolio';
 import './about.css';
 
@@ -28,6 +29,12 @@ export default function AboutSection() {
                   <span>{portfolio.education.period}</span>
                   <span>{portfolio.education.detail}</span>
                 </div>
+                {portfolio.education.courses?.length ? (
+                  <div className="about-coursework">
+                    <h5>Relevant Coursework</h5>
+                    <TagList items={portfolio.education.courses} />
+                  </div>
+                ) : null}
               </article>
             </section>
           </div>
